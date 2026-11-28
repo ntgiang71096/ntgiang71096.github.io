@@ -1,6 +1,6 @@
 # ntgiang71096.github.io
 
-Personal homepage of **Nguyễn Trường Giang (Nguyen Truong Giang)**, AI infrastructure engineer and [SGLang](https://github.com/sgl-project/sglang) contributor.
+Personal homepage of **Nguyễn Trường Giang (Nguyen Truong Giang)**, AI engineer and [SGLang](https://github.com/sgl-project/sglang) contributor.
 
 Live at **https://ntgiang71096.github.io**
 
