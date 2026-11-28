@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyễn Trường Giang (Nguyen Truong Giang) · SGLang contributor</title>
+<meta name="description" content="Nguyễn Trường Giang (Nguyen Truong Giang, ntgiang71096) – AI infrastructure engineer and SGLang contributor working on LLM inference performance on AMD GPUs.">
+<meta name="author" content="Nguyễn Trường Giang">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ntgiang71096.github.io/">
+<!-- Google Search Console: paste the <meta name="google-site-verification" ...> tag here. -->
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Nguyễn Trường Giang">
+<meta property="og:title" content="Nguyễn Trường Giang (Nguyen Truong Giang) · SGLang contributor">
+<meta property="og:description" content="AI infrastructure engineer working on LLM inference performance on AMD GPUs. Contributor to SGLang. Published as Truong Giang Nguyen.">
+<meta property="og:url" content="https://ntgiang71096.github.io/">
+<meta property="og:image" content="https://ntgiang71096.github.io/assets/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nguyễn Trường Giang – AI infrastructure engineer and SGLang contributor">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="profile:first_name" content="Giang">
+<meta property="profile:last_name" content="Nguyễn">
+<meta property="profile:username" content="ntgiang71096">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="me" href="https://github.com/ntgiang71096">
+<link rel="me" href="https://scholar.google.com/citations?user=FWl0ySIAAAAJ">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://ntgiang71096.github.io/#profilepage",
+      "url": "https://ntgiang71096.github.io/",
+      "name": "Nguyễn Trường Giang (Nguyen Truong Giang) · SGLang contributor",
+      "inLanguage": "en",
+      "dateCreated": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "mainEntity": { "@id": "https://ntgiang71096.github.io/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ntgiang71096.github.io/#person",
+      "name": "Nguyễn Trường Giang",
+      "alternateName": ["Nguyen Truong Giang", "Truong Giang Nguyen", "Giang Nguyen-Truong", "Giang Nguyen", "ntgiang71096"],
+      "givenName": "Giang",
+      "familyName": "Nguyễn",
+      "url": "https://ntgiang71096.github.io/",
+      "image": "https://ntgiang71096.github.io/assets/giang.jpg",
+      "jobTitle": "AI Infrastructure Engineer",
+      "worksFor": { "@type": "Organization", "name": "One Mount Group" },
+      "description": "AI infrastructure engineer and SGLang contributor working on LLM inference performance on AMD GPUs. Research on machine learning for software engineering published as Truong Giang Nguyen.",
+      "knowsAbout": ["SGLang", "LLM inference", "LLM serving", "GPU kernel optimization", "Triton", "AMD ROCm", "Speculative decoding", "Multimodal model serving", "Machine learning for software engineering", "Software vulnerability detection"],
+      "sameAs": [
+        "https://github.com/ntgiang71096",
+        "https://scholar.google.com/citations?user=FWl0ySIAAAAJ"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://github.com/sgl-project/sglang",
+      "name": "SGLang",
+      "description": "High-performance serving framework for large language models and multimodal models.",
+      "codeRepository": "https://github.com/sgl-project/sglang",
+      "programmingLanguage": "Python",
+      "contributor": { "@id": "https://ntgiang71096.github.io/#person" }
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --bg:#fbfaf8; --surface:#fff; --text:#16181d; --muted:#4f5562; --faint:#6b717d; --line:#e6e2da;
+  --accent:#0f6e78; --accent-soft:#e3f1f2; --accent-ink:#0b5560;
+  --merged:#6639c4; --merged-soft:#efe9fb; --open:#136c2e; --open-soft:#e6f4ea;
+  --radius:14px; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e1013; --surface:#15181d; --text:#ecebe8; --muted:#a3a8b3; --faint:#858b97; --line:#262a31;
+    --accent:#5cc8cf; --accent-soft:#13292c; --accent-ink:#8adbe0;
+    --merged:#c4aefc; --merged-soft:#2a2142; --open:#6fdd8b; --open-soft:#15301f;
+  }
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0}
+.skip:focus{left:1rem;top:1rem;z-index:10;background:var(--surface);padding:.5rem .75rem}
+.wrap{max-width:47rem;margin-inline:auto;padding-inline:1.25rem}
+p{margin:0 0 1rem}
+
+/* Hero */
+.hero{padding-top:clamp(3rem,9vw,5.5rem)}
+.id{display:flex;align-items:center;gap:clamp(1.25rem,4vw,2rem)}
+.avatar{flex:none;width:clamp(6rem,17vw,8.5rem);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--line),0 0 0 5px var(--surface),0 0 0 6px var(--line)}
+h1{margin:0;font-size:clamp(2rem,1.35rem + 2.9vw,2.85rem);line-height:1.08;letter-spacing:-.028em;font-weight:700}
+.aka{margin:.55rem 0 0;color:var(--muted);font-size:.95rem}
+.handle{font-family:var(--mono);font-size:.88em}
+.role{margin:.3rem 0 0;font-weight:500;font-size:.98rem}
+.lede{margin:1.6rem 0 0;font-size:clamp(1.06rem,1rem + .3vw,1.18rem);max-width:39rem}
+.links{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .95rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);text-decoration:none;font-weight:500;font-size:.93rem;line-height:1.25;transition:border-color .15s,color .15s}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn svg{flex:none;width:1.05rem;height:1.05rem;fill:currentColor}
+
+/* Sections */
+section{margin-top:clamp(2.75rem,7vw,3.75rem)}
+h2{display:flex;align-items:center;gap:.9rem;margin:0 0 1.3rem;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.vi{margin-top:1.4rem;padding:1rem 1.15rem;border-radius:var(--radius);background:var(--accent-soft);color:var(--text)}
+.tag{display:inline-block;margin-right:.45rem;padding:.05rem .5rem;border-radius:999px;background:var(--surface);color:var(--accent-ink);font-size:.72rem;font-weight:600;letter-spacing:.04em;vertical-align:.12em}
+
+/* SGLang */
+.summary{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;margin:0 0 1.2rem;font-size:.92rem;color:var(--muted)}
+.summary b{color:var(--text);font-weight:600}
+.summary a{margin-left:auto}
+.prs{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.pr{padding:1.15rem 1.3rem 1.2rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .6rem;margin-bottom:.5rem;font-size:.82rem;color:var(--faint)}
+.num{margin-left:auto;font-family:var(--mono);font-size:.8rem}
+.pill{padding:.12rem .55rem;border-radius:999px;font-size:.72rem;font-weight:600;letter-spacing:.02em}
+.merged{background:var(--merged-soft);color:var(--merged)}
+.open{background:var(--open-soft);color:var(--open)}
+.note{background:var(--accent-soft);color:var(--accent-ink)}
+.pr h3{margin:0 0 .4rem;font-size:1.07rem;line-height:1.38;font-weight:600}
+.pr h3 a{color:var(--text);text-decoration:none}
+.pr h3 a:hover{color:var(--accent)}
+.pr p{margin:0;color:var(--muted);font-size:.96rem}
+.stats{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem 1.75rem;margin:.95rem 0 0;padding:.9rem 0 0;border-top:1px dashed var(--line)}
+.stats li{font-size:.84rem;line-height:1.35;color:var(--muted);max-width:12rem}
+.stats strong{display:block;margin-bottom:.1rem;font-size:1.4rem;line-height:1.15;letter-spacing:-.015em;font-weight:700;color:var(--text);font-variant-numeric:tabular-nums}
+.pr .ctx{margin-top:.8rem;font-size:.8rem;color:var(--faint)}
+
+/* Publications */
+.pubs{list-style:none;margin:0;padding:0}
+.pub{display:grid;grid-template-columns:3.2rem 1fr;gap:1rem;padding:1.05rem 0;border-top:1px solid var(--line)}
+.pub:first-child{border-top:0;padding-top:.2rem}
+.year{padding-top:.08rem;font-size:.88rem;color:var(--faint);font-variant-numeric:tabular-nums}
+.pub-title{font-weight:600;line-height:1.4;color:var(--text);text-decoration:none}
+.pub-title:hover{color:var(--accent)}
+.authors{margin:.3rem 0 0;font-size:.92rem;color:var(--muted)}
+.authors b{font-weight:600;color:var(--text)}
+.venue{margin:.2rem 0 0;font-size:.88rem;color:var(--faint)}
+.venue span{font-weight:500;color:var(--muted)}
+.scholar{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin:0 0 1.4rem;padding:.85rem 1.1rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);font-size:.88rem;color:var(--muted)}
+.scholar strong{color:var(--text);font-size:1.05rem;font-variant-numeric:tabular-nums}
+.scholar a{margin-left:auto}
+
+footer{margin-top:clamp(3.5rem,9vw,5rem);padding-block:1.6rem 2.75rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;font-size:.86rem;color:var(--faint)}
+footer nav{display:flex;gap:1.1rem;margin-left:auto}
+
+@media (max-width:34rem){
+  .id{flex-direction:column;align-items:flex-start}
+  .pub{grid-template-columns:1fr;gap:.15rem}
+  .num,.summary a,.scholar a,footer nav{margin-left:0}
+  .summary a,.scholar a{flex-basis:100%}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero wrap">
+  <div class="id">
+    <img class="avatar" src="assets/giang.jpg" width="640" height="640" alt="Portrait of Nguyễn Trường Giang (Nguyen Truong Giang)" fetchpriority="high">
+    <div>
+      <h1>Nguyễn Trường Giang</h1>
+      <p class="aka">Nguyen Truong Giang · Truong Giang Nguyen · <span class="handle">@ntgiang71096</span></p>
+      <p class="role">AI Infrastructure Engineer · One Mount Group</p>
+    </div>
+  </div>
+  <p class="lede">I work on making large language model inference faster (attention kernels, speculative decoding and multimodal serving, lately on AMD Instinct GPUs) and contribute that work upstream to <a href="https://github.com/sgl-project/sglang">SGLang</a>.</p>
+  <nav class="links" aria-label="Profiles">
+    <a class="btn" rel="me" href="https://github.com/ntgiang71096"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>GitHub</a>
+    <a class="btn" rel="me" href="https://scholar.google.com/citations?user=FWl0ySIAAAAJ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>Google Scholar</a>
+    <a class="btn" href="https://github.com/sgl-project/sglang/pulls?q=is%3Apr+author%3Antgiang71096"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/></svg>SGLang pull requests</a>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <section id="about" aria-labelledby="about-h">
+    <h2 id="about-h">About</h2>
+    <p>I work on LLM serving performance: GPU attention kernels, speculative decoding, caching for hybrid models and multimodal serving. Most of my recent work targets AMD Instinct GPUs (MI350X, MI355X) with ROCm and Triton, and I contribute it to SGLang, the open-source serving framework for large language and multimodal models.</p>
+    <p>My research background is machine learning for software engineering and security: detecting vulnerability-fixing commits, pruning call graphs with transformers, fuzzing deep-learning libraries and explainable fault localization with LLMs. That work appeared at ESEC/FSE, ISSTA and SANER and in IEEE Transactions on Software Engineering, under the name Truong Giang Nguyen.</p>
+    <p class="vi" lang="vi"><span class="tag">Tiếng Việt</span>Xin chào, tôi là <strong>Nguyễn Trường Giang</strong>, kỹ sư hạ tầng AI tại One Mount Group. Tôi tối ưu hiệu năng suy luận mô hình ngôn ngữ lớn (LLM): attention kernel trên GPU, speculative decoding và phục vụ mô hình đa phương thức, chủ yếu trên GPU AMD. Tôi đóng góp các cải tiến này cho SGLang, framework mã nguồn mở để phục vụ LLM. Hướng nghiên cứu của tôi là học máy cho kỹ nghệ phần mềm và bảo mật, với các công bố tại ESEC/FSE, ISSTA, SANER và tạp chí IEEE TSE.</p>
+  </section>
+
+  <section id="sglang" aria-labelledby="sglang-h">
+    <h2 id="sglang-h">Open source · SGLang</h2>
+    <p><a href="https://github.com/sgl-project/sglang">SGLang</a> is a high-performance, open-source serving framework for large language and multimodal models. My contributions focus on its AMD ROCm path and multimodal serving. My first one was credited in the <a href="https://github.com/sgl-project/sglang/releases/tag/v0.5.13">v0.5.13 release notes</a>.</p>
+    <p class="summary"><span><b>4 merged</b> (3 authored, 1 co-authored)</span><span><b>1</b> in review</span><a href="https://github.com/sgl-project/sglang/pulls?q=is%3Apr+author%3Antgiang71096">All my SGLang PRs ↗</a></p>
+
+    <ol class="prs">
+      <li class="pr">
+        <div class="meta"><span class="pill merged">Merged</span><time datetime="2026-06-19">Jun 2026</time><span class="num">#27382</span></div>
+        <h3><a href="https://github.com/sgl-project/sglang/pull/27382">Split-KV flash-decode attention for EAGLE target-verify</a></h3>
+        <p>When the target model verifies speculative-decoding drafts, the Triton backend walked the long KV cache serially per head. Two new Triton kernels split that prefix across parallel programs and merge the partial results with a log-sum-exp reduction.</p>
+        <ul class="stats">
+          <li><strong>11×</strong>faster verify attention at 16K context</li>
+          <li><strong>+30.6%</strong>output throughput, end to end</li>
+          <li><strong>−24%</strong>time per output token</li>
+        </ul>
+        <p class="ctx">AMD MI350X · Qwen3.6-35B-A3B-FP8 · NEXTN speculative decoding · GSM8K accuracy unchanged</p>
+      </li>
+
+      <li class="pr">
+        <div class="meta"><span class="pill merged">Merged</span><time datetime="2026-06-18">Jun 2026</time><span class="num">#27793</span></div>
+        <h3><a href="https://github.com/sgl-project/sglang/pull/27793">Tuned Triton extend-attention tiles for gfx950 (head_dim &gt; 128)</a></h3>
+        <p>Long-context prefill for head_dim-256 models such as Qwen3.5 was dominated by the Triton extend-attention kernel, which used one tile size on every AMD architecture. Doubling the query tile on gfx950 halves the KV traffic per call.</p>
+        <ul class="stats">
+          <li><strong>1.6×</strong>faster extend-attention kernel</li>
+          <li><strong>−19%</strong>full prefill time on a 100K-token prompt</li>
+        </ul>
+        <p class="ctx">AMD MI350X · BF16 · GSM8K accuracy and speculative accept length unchanged</p>
+      </li>
+
+      <li class="pr">
+        <div class="meta"><span class="pill merged">Merged</span><time datetime="2026-06-01">Jun 2026</time><span class="pill note">First contribution</span><span class="num">#25669</span></div>
+        <h3><a href="https://github.com/sgl-project/sglang/pull/25669">Async multimodal preprocessing in the EPD encode server</a></h3>
+        <p>Image, video and audio preprocessing ran synchronously on the encoder's asyncio event loop, so concurrent requests queued behind each other. It now runs in a dedicated thread pool.</p>
+        <ul class="stats">
+          <li><strong>−18%</strong>median end-to-end latency</li>
+          <li><strong>+26%</strong>request throughput</li>
+        </ul>
+        <p class="ctx">AMD MI355X · Qwen3.6-35B-A3B with encode/prefill/decode disaggregation · 8 × 720p images per request</p>
+      </li>
+
+      <li class="pr">
+        <div class="meta"><span class="pill merged">Merged</span><time datetime="2026-07-15">Jul 2026</time><span class="pill note">Co-authored</span><span class="num">#30359</span></div>
+        <h3><a href="https://github.com/sgl-project/sglang/pull/30359">Radix cache with mamba-extra-buffer for Qwen3.5 on ROCm</a></h3>
+        <p>Enabled the mamba extra-buffer mode on ROCm so hybrid linear-attention models such as Qwen3.5 can use radix caching on AMD GPUs. My commit from <a href="https://github.com/sgl-project/sglang/pull/27141">#27141</a> landed through #30359 with co-author credit and unblocked the Qwen3.5-397B-A17B nightly test in AMD CI.</p>
+      </li>
+
+      <li class="pr">
+        <div class="meta"><span class="pill open">Open</span><time datetime="2026-10-09">Oct 2026</time><span class="num">#43354</span></div>
+        <h3><a href="https://github.com/sgl-project/sglang/pull/43354">Fix wrong MoE output at small batch with aiter FP8 block-scale</a></h3>
+        <p>On the ROCm v0.5.20 and v0.5.21 images, Qwen3.6-35B-A3B-FP8 at TP1 degrades into “!!!!” after a few tokens when a single request is running. aiter's split-K stage-1 MoE GEMM accumulates into an uninitialized buffer when each split owns one K tile; the fix lowers the split count so every split keeps at least two.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="publications" aria-labelledby="pubs-h">
+    <h2 id="pubs-h">Publications</h2>
+    <p>Published as <strong>Truong Giang Nguyen</strong> (also <strong>Giang Nguyen-Truong</strong>).</p>
+    <div class="scholar"><span><strong>379</strong> citations</span><span>h-index <strong>9</strong></span><span>i10-index <strong>9</strong></span><span>Google Scholar, Nov 2026</span><a href="https://scholar.google.com/citations?user=FWl0ySIAAAAJ">Full list ↗</a></div>
+
+    <ol class="pubs">
+      <li class="pub">
+        <span class="year">2024</span>
+        <div>
+          <a class="pub-title" href="https://doi.org/10.1109/SANER60148.2024.00064">Demystifying Faulty Code: Step-by-Step Reasoning for Explainable Fault Localization</a>
+          <p class="authors">Ratnadira Widyasari, Jia Wei Ang, <b>Truong Giang Nguyen</b>, Neil Sharma, David Lo</p>
+          <p class="venue"><span>IEEE SANER 2024</span> · <a href="https://arxiv.org/abs/2403.10507">arXiv</a></p>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year">2023</span>
+        <div>
+          <a class="pub-title" href="https://doi.org/10.1109/TSE.2023.3281275">Multi-Granularity Detector for Vulnerability Fixes</a>
+          <p class="authors"><b>Truong Giang Nguyen</b>, Thanh Le-Cong, Hong Jin Kang, Ratnadira Widyasari, Chengran Yang, Zhipeng Zhao, Bowen Xu, Jiayuan Zhou, Xin Xia, Ahmed E. Hassan, Xuan-Bach D. Le, David Lo</p>
+          <p class="venue"><span>IEEE Transactions on Software Engineering</span> 49(8), 2023</p>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year">2022</span>
+        <div>
+          <a class="pub-title" href="https://doi.org/10.1145/3540250.3558936">VulCurator: A Vulnerability-Fixing Commit Detector</a>
+          <p class="authors"><b>Truong Giang Nguyen</b>, Thanh Le-Cong, Hong Jin Kang, Xuan-Bach D. Le, David Lo</p>
+          <p class="venue"><span>ESEC/FSE 2022</span>, tool demo · <a href="https://github.com/ntgiang71096/vfdetector">Code</a></p>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year">2022</span>
+        <div>
+          <a class="pub-title" href="https://doi.org/10.1145/3540250.3549175">AutoPruner: Transformer-Based Call Graph Pruning</a>
+          <p class="authors">Thanh Le-Cong, Hong Jin Kang, <b>Truong Giang Nguyen</b>, Stefanus Agus Haryono, David Lo, Xuan-Bach D. Le, Quyet Thang Huynh</p>
+          <p class="venue"><span>ESEC/FSE 2022</span></p>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year">2022</span>
+        <div>
+          <a class="pub-title" href="https://doi.org/10.1145/3533767.3534398">Test Mimicry to Assess the Exploitability of Library Vulnerabilities</a>
+          <p class="authors">Hong Jin Kang, <b>Truong Giang Nguyen</b>, Bach Le, Corina S. Păsăreanu, David Lo</p>
+          <p class="venue"><span>ISSTA 2022</span></p>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year">2022</span>
+        <div>
+          <a class="pub-title" href="https://doi.org/10.1109/SANER53432.2022.00018">HERMES: Using Commit-Issue Linking to Detect Vulnerability-Fixing Commits</a>
+          <p class="authors"><b>Giang Nguyen-Truong</b>, Hong Jin Kang, David Lo, Abhishek Sharma, Andrew E. Santosa, Asankhaya Sharma, Ming Yi Ang</p>
+          <p class="venue"><span>IEEE SANER 2022</span></p>
+        </div>
+      </li>
+      <li class="pub">
+        <span class="year">2022</span>
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2212.04038">SkipFuzz: Active Learning-based Input Selection for Fuzzing Deep Learning Libraries</a>
+          <p class="authors">Hong Jin Kang, Pattarakrit Rattanukul, Stefanus Agus Haryono, <b>Truong Giang Nguyen</b>, Chaiyong Ragkhitwetsagul, Corina Păsăreanu, David Lo</p>
+          <p class="venue"><span>arXiv preprint</span> 2212.04038</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Nguyễn Trường Giang (Nguyen Truong Giang) · Updated 28 Nov 2026</span>
+  <nav aria-label="Elsewhere">
+    <a rel="me" href="https://github.com/ntgiang71096">GitHub</a>
+    <a rel="me" href="https://scholar.google.com/citations?user=FWl0ySIAAAAJ">Scholar</a>
+    <a href="https://github.com/ntgiang71096/ntgiang71096.github.io">Source</a>
+  </nav>
+</footer>
+</body>
+</html>
